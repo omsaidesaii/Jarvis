@@ -1,0 +1,27 @@
+ Here is a simple Java program to find the largest of two numbers:
+```csharp
+import java.util.Scanner;
+
+public class LargestOfTwoNumbers {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.print("Enter the first number: ");
+        int num1 = scanner.nextInt();
+
+        System.out.print("Enter the second number: ");
+        int num2 = scanner.nextInt();
+
+        if (num1 > num2) {
+            System.out.println("The largest number is: " + num1);
+        } else {
+            System.out.println("The largest number is: " + num2);
+        }
+
+        scanner.close();
+    }
+}
+```
+This program takes two numbers as input from the user and checks which number is larger. It then prints out the largest number.
+
+Note: This program assumes that the user will enter two valid integer numbers. If the user enters a non-integer value or leaves the input blank, the program may encounter an error.

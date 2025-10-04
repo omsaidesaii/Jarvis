@@ -1,0 +1,25 @@
+ A quadratic equation is an equation of the form ax^2 + bx + c = 0, where a, b, and c are constants, and a ≠ 0. The solutions to a quadratic equation can be found using the quadratic formula:
+
+x = (-b ± √(b^2 - 4ac)) / 2a
+
+The term under the square root, b^2 - 4ac, is called the discriminant. The discriminant determines the number and type of solutions to the quadratic equation.
+
+If the discriminant is positive, there are two distinct real solutions.
+If the discriminant is zero, there is exactly one real solution.
+If the discriminant is negative, there are no real solutions, but there are two complex solutions.
+
+Here is an example of how to solve a quadratic equation:
+
+Solve the quadratic equation 2x^2 - 3x - 2 = 0.
+
+In this equation, a = 2, b = -3, and c = -2.
+
+Using the quadratic formula, we get:
+
+x = (3 ± √((-3)^2 - 4(2)(-2))) / 2(2)
+x = (3 ± √(9 + 16)) / 4
+x = (3 ± √25) / 4
+x = (3 ± 5) / 4
+x = 4 or x = -1/2
+
+Therefore, the solutions to the quadratic equation 2x^2 - 3x - 2 = 0 are x = 4 and x = -1/2.

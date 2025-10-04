@@ -1,0 +1,49 @@
+ Hello Omsai Desai,
+
+I am a content writer and I would be happy to help you with writing a letter program to generate Fibonacci sequence in Java. Here is a sample letter that you can use:
+
+---
+
+Dear [Recipient],
+
+I am writing to share a Java program that generates the Fibonacci sequence up to a specified number. The Fibonacci sequence is a series of numbers in which each number is the sum of the two preceding ones, usually starting with 0 and 1.
+
+Here is the Java code that implements this:
+
+```java
+public class Fibonacci {
+    public static void main(String[] args) {
+        int num = 10; // specify the number up to which the Fibonacci sequence should be generated
+        System.out.println("Fibonacci sequence up to " + num + ":");
+        for (int i = 0; i <= num; i++) {
+            System.out.print(fibonacci(i) + " ");
+        }
+    }
+
+    public static int fibonacci(int n) {
+        if (n == 0) {
+            return 0;
+        } else if (n == 1) {
+            return 1;
+        } else {
+            return fibonacci(n - 1) + fibonacci(n - 2);
+        }
+    }
+}
+```
+
+In this program, the `fibonacci()` method is a recursive function that calculates the nth number in the Fibonacci sequence. The `main()` method generates the Fibonacci sequence up to a specified number by calling the `fibonacci()` method for each number in the sequence.
+
+I hope you find this Java program helpful. Please let me know if you have any questions or if there is anything else I can assist you with.
+
+Best regards,
+
+[Your Name]
+
+---
+
+I hope this helps! Let me know if you have any questions or if you need further clarification.
+
+Best regards,
+
+[Your Name]
